@@ -1,0 +1,5 @@
+<linker>
+  <!-- VContainer builds these types by reflection; keep IL2CPP stripping from removing their constructors. -->
+  <assembly fullname="ZWD.Core" preserve="all" />
+  <assembly fullname="ZWD.App" preserve="all" />
+</linker>

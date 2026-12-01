@@ -1,0 +1,17 @@
+{
+    "name": "ZWD.App",
+    "rootNamespace": "ZWD.App",
+    "references": [
+        "ZWD.Core",
+        "VContainer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
